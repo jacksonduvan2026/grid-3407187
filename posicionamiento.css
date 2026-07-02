@@ -1,0 +1,27 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 2px solid red;
+    background-color: rgba(219, 219, 219, 0.74);
+    height: 500px;
+}
+
+.item1{
+    background-color: rgb(255, 74, 74);
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+.item2{
+    background-color: rgb(117, 117, 255);
+}
+.item3{
+    background-color: yellow;
+}
+.item4{
+    background-color: pink;
+}
+.item5{
+    background-color: purple;
+}
